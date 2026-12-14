@@ -1,0 +1,139 @@
+{
+  "notices": [
+    {
+      "id": "n_001",
+      "category": "classes",
+      "title_en": "Class rescheduled",
+      "title_bn": "ক্লাসের সময় পরিবর্তন",
+      "body_en": "Tomorrow's Math class moves from 4 PM to 5 PM. Please join the live room 5 minutes before the new start time and keep your geometry notebook ready.",
+      "body_bn": "আগামীকালের গণিত ক্লাস বিকাল ৪টার বদলে ৫টায় হবে। নতুন সময় শুরুর ৫ মিনিট আগে লাইভ রুমে যুক্ত হন এবং জ্যামিতি খাতা সাথে রাখুন।",
+      "published_at": "09:45:00",
+      "is_read": false,
+      "attachment_url": "https://example.edu/schedules/math-room-4b",
+      "attachment_label_en": "Updated class link",
+      "attachment_label_bn": "নতুন ক্লাস লিংক"
+    },
+    {
+      "id": "n_002",
+      "category": "general",
+      "title_en": "Holiday notice",
+      "title_bn": "ছুটির বিজ্ঞপ্তি",
+      "body_en": "Classes will be off on Monday for the national holiday. Regular academic activities and doubt-clearing sessions will resume on Tuesday morning.",
+      "body_bn": "জাতীয় ছুটির কারণে সোমবার ক্লাস বন্ধ থাকবে। মঙ্গলবার সকাল থেকে নিয়মিত ক্লাস ও ডাউট-ক্লিয়ারিং সেশন পুনরায় শুরু হবে।",
+      "published_at": "11:59:59",
+      "is_read": true
+    },
+    {
+      "id": "n_003",
+      "category": "exams",
+      "title_en": "Exam reminder",
+      "title_bn": "পরীক্ষার অনুস্মারক",
+      "body_en": "Model Test 2 starts tomorrow at 10 AM. Be ready 10 minutes early. Make sure your student ID and stable internet connection are checked beforehand.",
+      "body_bn": "মডেল টেস্ট ২ আগামীকাল সকাল ১০টায় শুরু হবে। ১০ মিনিট আগে প্রস্তুত থাকুন। আপনার স্টুডেন্ট আইডি এবং স্থিতিশীল ইন্টারনেট সংযোগ আগে থেকেই যাচাই করে নিন।",
+      "published_at": "16:00:01",
+      "is_read": false,
+      "attachment_url": "https://example.edu/exams/model-test-2-guidelines",
+      "attachment_label_en": "Exam guidelines PDF",
+      "attachment_label_bn": "পরীক্ষার নির্দেশিকা পিডিএফ"
+    },
+    {
+      "id": "n_004",
+      "category": "general",
+      "title_en": "App update available",
+      "title_bn": "অ্যাপের নতুন সংস্করণ এসেছে",
+      "body_en": "Update the app to get the latest fixes and features, including faster offline notice caching and smoother video playback.",
+      "body_bn": "সর্বশেষ ফিক্স ও ফিচার পেতে অ্যাপ আপডেট করুন, যার মধ্যে দ্রুত অফলাইন নোটিশ ক্যাশিং এবং মসৃণ ভিডিও প্লেব্যাক অন্তর্ভুক্ত রয়েছে।",
+      "published_at": "17:30:00",
+      "is_read": true
+    },
+    {
+      "id": "n_005",
+      "category": "classes",
+      "title_en": "Live class recording available",
+      "title_bn": "লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে",
+      "body_en": "Yesterday's English class recording is now available. You can review the grammar worksheet discussion and practice exercises anytime.",
+      "body_bn": "গতকালের ইংরেজি ক্লাসের রেকর্ডিং এখন পাওয়া যাচ্ছে। আপনি যেকোনো সময় গ্রামার ওয়ার্কশিট আলোচনা এবং অনুশীলনগুলো দেখে নিতে পারেন।",
+      "published_at": "19:00:00",
+      "is_read": true,
+      "attachment_url": "https://example.edu/recordings/english-grammar-12",
+      "attachment_label_en": "Watch recording",
+      "attachment_label_bn": "রেকর্ডিং দেখুন"
+    },
+    {
+      "id": "n_006",
+      "category": "exams",
+      "title_en": "Exam routine published",
+      "title_bn": "পরীক্ষার রুটিন প্রকাশিত হয়েছে",
+      "body_en": "The final term exam routine for all batches has been published. Please check your subject dates, reporting times, and room allocations carefully.",
+      "body_bn": "সকল ব্যাচের চূড়ান্ত পরীক্ষার রুটিন প্রকাশিত হয়েছে। অনুগ্রহ করে আপনার বিষয়ের তারিখ, রিপোর্টিং সময় এবং রুম নম্বর মনোযোগ দিয়ে দেখে নিন।",
+      "published_at": "08:15:00",
+      "is_read": false,
+      "attachment_url": "https://example.edu/exams/final-routine-2026.pdf",
+      "attachment_label_en": "Download routine PDF",
+      "attachment_label_bn": "রুটিন পিডিএফ ডাউনলোড"
+    },
+    {
+      "id": "n_007",
+      "category": "classes",
+      "title_en": "Physics lab group split",
+      "title_bn": "পদার্থবিজ্ঞান ল্যাব গ্রুপ বিভাজন",
+      "body_en": "Section A and Section B will attend the optics practical in two separate slots on Wednesday to ensure everyone gets hands-on equipment access.",
+      "body_bn": "প্রত্যেকে যাতে যন্ত্রপাতি ব্যবহারের সুযোগ পায় সেজন্য বুধবার সেকশন এ এবং সেকশন বি আলাদা দুটি স্লটে অপটিক্স প্র্যাকটিক্যালে অংশ নেবে।",
+      "published_at": "10:20:00",
+      "is_read": false
+    },
+    {
+      "id": "n_008",
+      "category": "general",
+      "title_en": "Fee reminder",
+      "title_bn": "বেতন পরিশোধের অনুস্মারক",
+      "body_en": "Monthly tuition fee payment for this term is due by Friday. Ignore this notice if you have already completed your payment.",
+      "body_bn": "এই টার্মের মাসিক বেতন পরিশোধের শেষ তারিখ শুক্রবার। আপনি ইতোমধ্যে পরিশোধ করে থাকলে এই বিজ্ঞপ্তিটি উপেক্ষা করুন।",
+      "published_at": "12:10:00",
+      "is_read": true
+    },
+    {
+      "id": "n_009",
+      "category": "exams",
+      "title_en": "Biology quiz syllabus",
+      "title_bn": "জীববিজ্ঞান কুইজের সিলেবাস",
+      "body_en": "Next week's short quiz will cover Chapters 4 and 5 only. Diagrams and short definitions will carry 40% of the total marks.",
+      "body_bn": "আগামী সপ্তাহের সংক্ষিপ্ত কুইজটি শুধুমাত্র অধ্যায় ৪ এবং ৫ থেকে হবে। চিত্র এবং সংক্ষিপ্ত সংজ্ঞায় মোট নম্বরের ৪০% থাকবে।",
+      "published_at": "13:45:00",
+      "is_read": false
+    },
+    {
+      "id": "n_010",
+      "category": "classes",
+      "title_en": "Extra Chemistry revision",
+      "title_bn": "রসায়ন অতিরিক্ত রিভিশন ক্লাস",
+      "body_en": "An optional organic chemistry problem-solving session has been added this Saturday at 3 PM for students preparing for upcoming assessments.",
+      "body_bn": "আসন্ন মূল্যায়নের প্রস্তুতির জন্য এই শনিবার বিকাল ৩টায় একটি ঐচ্ছিক জৈব রসায়ন সমস্যা-সমাধান ক্লাস যুক্ত করা হয়েছে।",
+      "published_at": "15:05:00",
+      "is_read": true
+    },
+    {
+      "id": "n_011",
+      "category": "general",
+      "title_en": "Library hours extended",
+      "title_bn": "লাইব্রেরির সময়সূচি বৃদ্ধি",
+      "body_en": "During exam preparation weeks, the campus study library will remain open until 8 PM on weekdays with quiet study desks available.",
+      "body_bn": "পরীক্ষার প্রস্তুতি সপ্তাহগুলোতে ক্যাম্পাস স্টাডি লাইব্রেরি সপ্তাহের দিনগুলোতে রাত ৮টা পর্যন্ত খোলা থাকবে এবং নীরব অধ্যয়নের ব্যবস্থা থাকবে।",
+      "published_at": "18:00:00",
+      "is_read": true
+    },
+    {
+      "id": "n_012",
+      "category": "exams",
+      "title_en": "Answer script review",
+      "title_bn": "উত্তরপত্র পর্যালোচনা",
+      "body_en": "Graded scripts for Model Test 1 are now available for review. Students may submit recheck requests through their batch mentor by Thursday.",
+      "body_bn": "মডেল টেস্ট ১-এর মূল্যায়নকৃত উত্তরপত্র এখন দেখার জন্য উন্মুক্ত। শিক্ষার্থীরা বৃহস্পতিবারের মধ্যে ব্যাচ মেন্টরের মাধ্যমে পুনর্মূল্যায়নের আবেদন করতে পারবে।",
+      "published_at": "20:15:00",
+      "is_read": false,
+      "attachment_url": "https://example.edu/exams/recheck-form",
+      "attachment_label_en": "Recheck request form",
+      "attachment_label_bn": "পুনর্মূল্যায়ন ফর্ম"
+    }
+  ]
+}
